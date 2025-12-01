@@ -1,0 +1,16 @@
+{
+  "exito": true,
+  "datos": [
+    {
+      "id": 1,
+      "nombre": "Juan",
+      "email": "juan@example.com"
+    },
+    {
+      "id": 2,
+      "nombre": "Ana",
+      "email": "ana@example.com"
+    }
+  ],
+  "total": 2
+}
